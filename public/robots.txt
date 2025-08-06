@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+
+# Prevent crawling of error pages
+Disallow: /404
+
+# Prevent crawling of any query parameters
+Disallow: /*?*
+
+# Prevent crawling of any hash fragments
+Disallow: /*#
+
+# Allow crawling of static assets
+Allow: /*.js$
+Allow: /*.css$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.svg$
+Allow: /*.ico$
+
+# Rate limiting
+Crawl-delay: 1
+
+# Sitemaps
+Sitemap: https://thesocial.study/sitemap.xml
